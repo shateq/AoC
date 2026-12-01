@@ -1,0 +1,8 @@
+* 2026
+  This year I decided to try hard on this challenges testing my new 
+  Ocaml language skills, yes I will try doing them in 
+
+** Ocaml
+   I would write about my attempts on solving any challenge here using 
+   this tasty ecosystem. I've barely watched 3 chapters of 3110 course.
+   I'm keen on to torture myself with this one. You motivate me.
