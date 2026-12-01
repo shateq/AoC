@@ -48,7 +48,7 @@
 
             shellHook = ''
               echo nix shell loaded
-              exec fish'';
+            '';
           };
         };
     };
