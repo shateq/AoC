@@ -23,8 +23,7 @@ let sort_tuple_list compare_fun (lst : ('a * 'b) list) =
   List.sort compare_fun lst
 
 (* added for part 2*)
-let compare_desc (_, a) (_, b) = compare b a
-let sort_list_desc = sort_tuple_list compare_desc
+let sort_list_desc lst = sort_tuple_list (fun (_, a) (_, b) -> compare b a) lst
 
 (* had this thing with [] -> (), side effects right? *)
 (* so we change it to 1, and also return x * recursion at the second branch  *)
@@ -37,8 +36,7 @@ let rec print_tuple_list lst =
       x * print_tuple_list rest
 
 (* PART TWO *)
-let compare_asc (_, a) (_, b) = compare a b
-let sort_list_asc = sort_tuple_list compare_asc
+let sort_list_asc lst = sort_tuple_list (fun (_, a) (_, b) -> compare a b) lst
 
 let () =
   populate_table inputs;

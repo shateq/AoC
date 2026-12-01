@@ -6,3 +6,14 @@
    I would write about my attempts on solving any challenge here using 
    this tasty ecosystem. I've barely watched 3 chapters of 3110 course.
    I'm keen on to torture myself with this one. You motivate me.
+
+*** Building
+    Dune build system is pretty good for this task, I am using nix flake
+    so that dependencies downloaded for me, and use `nix develop` - short.
+    Then using `dune exec ./bin/dayXX.ml` being in the project root, runs
+    the specified day.
+
+    I will work on the nix build command support.
+    Also its required to append the file name of the day to 'names'
+    to the dune file inside `bin/` directory. So that dune gets the target.
+    It's all very new to me, maybe there is a better approach.
