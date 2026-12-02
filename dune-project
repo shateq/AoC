@@ -2,8 +2,6 @@
 
 (name advent-2026)
 
-(generate_opam_files true)
-
 (source
  (github username/reponame))
 
