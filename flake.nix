@@ -38,9 +38,9 @@
           };
 
           devShells.default = pkgs.mkShell {
+            inputsFrom = [ self.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+
             buildInputs = with pkgs.ocamlPackages; [
-              pkgs.dune
-              ocaml
               ocaml-lsp
               ocamlformat
               utop
